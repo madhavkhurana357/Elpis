@@ -1,0 +1,6 @@
+zone_id,zone_name,severity,vulnerability,population,accessibility,days_since_drop
+Z101,Nepal,8,7,12500,2,5
+Z102,Delhi,9,9,45000,4,2
+Z103,Mumbai,6,5,3200,1,8
+Z104,Kolkata,4,3,18000,5,1
+Z105,Patna,7,8,1130,3,3

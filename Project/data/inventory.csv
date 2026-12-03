@@ -1,0 +1,5 @@
+item_id,item_name,unit,available_qty,required_per_1000
+I001,Water Packs,pack,6000,150
+I002,Medical Kits,kit,400,20
+I003,Food Rations,box,8010,200
+I004,Emergency Tents,unit,250,10
